@@ -1,0 +1,2 @@
+# Favorites
+Explorer Favorites
